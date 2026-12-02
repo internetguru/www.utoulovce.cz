@@ -234,8 +234,12 @@ div.list.multiple dl {
 .denni-menu .dm-offer-heading { margin: 0; font-size: 1em; font-weight: bold; text-align: left; text-transform: none; color: inherit; }
 #content .denni-menu .dm-offer-note { font-weight: normal; margin: 0.25rem 0 0; }
 .denni-menu .dm-day { margin: 2rem 0 0.75rem; padding: 0 0 0.4rem; border-bottom: thin solid #272727; font-size: 1em; font-weight: bold; text-align: left; text-transform: none; color: inherit; }
-.denni-menu .dm-offer-head + .dm-day { margin-top: 0; }
+.denni-menu .dm-offer-head + .dm-day, .denni-menu .dm-offer-head + .dm-day-past > .dm-day { margin-top: 0; }
 .denni-menu .dm-day--today { color: #A5130F; border-color: #A5130F; }
+.denni-menu .dm-day--past { color: #595959; }
+.denni-menu .dm-day--past > :is(h2, h3, h4, h5, h6) { margin: 0; padding: 0; font: inherit; text-align: left; text-transform: none; color: inherit; }
+.denni-menu .dm-day--past:hover { color: #A5130F; }
+.denni-menu .dm-day--past:focus-visible { outline: medium solid #A5130F; outline-offset: 0.2rem; }
 .denni-menu .dm-today { padding: 0 0.6em; font-weight: normal; line-height: 1.4; }
 .denni-menu .dm-items { padding: 0; margin: 0; }
 .denni-menu .dm-item { margin-left: 0; font-style: italic; border-bottom: thin solid #ddd; padding: 0 0 0.2em; margin-bottom: 1em; }
